@@ -1,0 +1,33 @@
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# User directories to exclude
+AppData/
+Local Settings/
+My Documents/
+Documents/My Music/
+Documents/My Pictures/
+Documents/My Videos/
+Cookies/
+NetHood/
+PrintHood/
+Recent/
+SendTo/
+Start Menu/
+Templates/
+Application Data/
+
+# Claude files
+.claude/
+.claude.json
+.claude.json.backup
+
+# Other temporary files
+*.tmp
+*.log
+.DS_Store
+node_modules/
+.env
